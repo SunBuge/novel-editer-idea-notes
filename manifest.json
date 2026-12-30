@@ -1,0 +1,27 @@
+{
+  "id": "com.sunbuge.idea-notes",
+  "name": { "zh-CN": "灵感便签", "en": "Idea Notes" },
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "minAppVersion": "0.1.0",
+  "entry": "main.js",
+  "icon": "icon.svg",
+  "description": {
+    "zh-CN": "在编辑页右侧窄栏快速记下灵感便签，点击即可复制到剪贴板；便签保存在插件私有存储中（最多 50 条）。",
+    "en": "Quick idea notes in the editor right rail; click to copy. Notes are kept in plugin private storage (up to 50)."
+  },
+  "author": "SunBuge",
+  "license": "MIT",
+  "repository": "https://github.com/SunBuge/novel-editer-idea-notes",
+  "permissions": ["storage", "clipboard.write", "notify"],
+  "contributes": {
+    "railPanels": [
+      {
+        "id": "notes",
+        "title": { "zh-CN": "灵感便签", "en": "Idea Notes" },
+        "icon": "icon.svg",
+        "order": 200
+      }
+    ]
+  }
+}
